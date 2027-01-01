@@ -1,0 +1,23 @@
+# Configuration for vellum (~/.config/vellum/config.toml)
+
+[general]
+# Single video source applied to all monitors (relative names resolve under ~/.local/share/vellum/wallpapers/)
+media = "wallpaper.mp4"
+decoder = "auto"          # auto | nvdec | vaapi | vulkan | software
+software_threads = 2      # explicit thread cap for software fallback
+fps_cap = 60              # 0 = media native FPS
+scaling = "cover"         # cover | contain | stretch | panoramic
+loop_mode = "keyframe"    # keyframe | crossfade
+fallback_threshold = 3    # consecutive DMA-BUF import failures before SHM latch
+fence_timeout_ms = 500    # watchdog timeout for unsignaled release fences
+
+# Optional: remove `media` above to assign different videos per monitor:
+# [outputs."DP-1"]
+# media = "wallpaper-dp1.mp4"
+#
+# [outputs."DP-2"]
+# media = "wallpaper-dp2.mp4"
+
+# Optional: panoramic span across monitors (requires scaling = "panoramic"):
+# [panoramic]
+# media = "wallpaper-span.mp4"

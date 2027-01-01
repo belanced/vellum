@@ -1,0 +1,7 @@
+{
+  "uuid": "vellum@local",
+  "name": "vellum Live Wallpaper",
+  "description": "Low-resource GPU-accelerated live wallpaper compositor integration for GNOME Shell",
+  "shell-version": ["50"],
+  "version": 1
+}
