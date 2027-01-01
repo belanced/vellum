@@ -153,3 +153,7 @@ gnome-extensions info vellum@local
   ```bash
   journalctl --user _COMM=gnome-shell -n 50 --no-pager | grep -i vellum
   ```
+
+## License
+
+`vellum` is licensed under the **GNU General Public License v3.0 or later** (`GPL-3.0-or-later`). See [LICENSE](LICENSE) for details.
